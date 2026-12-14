@@ -1,0 +1,2 @@
+# Add one anchored expression per approved destination hostname.
+# For example: ^updates[.]example[.]com$
